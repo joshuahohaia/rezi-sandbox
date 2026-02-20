@@ -1,0 +1,22 @@
+{
+  "name": "rezi-sandbox",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx tsx src/main.ts",
+    "standings": "npx tsx src/examples/standings.ts",
+    "players": "npx tsx src/examples/players.ts",
+    "fixtures": "npx tsx src/examples/fixtures.ts"
+  },
+  "keywords": ["rezi", "tui", "fpl", "premier-league"],
+  "author": "",
+  "license": "ISC",
+  "description": "Rezi TUI sandbox with Fantasy Premier League API examples",
+  "dependencies": {
+    "@rezi-ui/core": "^0.1.0-alpha.20",
+    "@rezi-ui/node": "^0.1.0-alpha.20",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
